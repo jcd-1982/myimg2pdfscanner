@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">MyImgToPdfScanner</string>
+    <string name="add_images">Add images :</string>
+    <string name="generate_pdf">"Click button to generate PDF file. PDF file will be saved in Downloads folder"</string>
+    <string name="processed_image">Processed Image</string>
+    <string name="button_crop_label">Crop/Rotate</string>
+    <string name="button_add_images_label">Add images</string>
+    <string name="button_generate_pdf_label">Generate PDF</string>
+    <string name="text_add_images">Click button to add images. Images will display in gallery below. Click on images to edit them. Scroll to see all images.</string>
+    <string name="buttonAddImages_contentDescription">Button to add new images to gallery</string>
+    <string name="buttonGeneratePdf_contentDescription">Button to generate PDF file</string>
+    <string name="brightness_label_with_value">Brightness: %1$d</string>
+    <string name="contrast_label_with_value">Contrast: %1$d</string>
+    <string name="buttonCancel_contentDescription">Button to cancel image modification</string>
+    <string name="image_edit_title">Edit image</string>
+    <string name="buttonValidate_contentDescription">Button to validate image modification</string>
+    <string name="editedImageView_contentDescription">ImageView to display the current edited image</string>
+    <string name="brightness_label_initial_value">Brightness:100</string>
+    <string name="contrast_label_initial_value">Contrast:100</string>
+</resources>

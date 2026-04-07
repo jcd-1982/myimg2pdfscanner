@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Toolbar
+        android:id="@+id/actionBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/buttonCancel"
+            android:contentDescription="@string/buttonCancel_contentDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            app:srcCompat="@drawable/ucrop_ic_cross"
+            tools:ignore="PrivateResource"
+            android:background="@color/white"
+            android:layout_gravity="start"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/TextAppearance.Widget.AppCompat.Toolbar.Title"
+            android:layout_margin="12dp"
+            android:text="@string/image_edit_title"
+            android:layout_gravity="start"/>
+
+        <ImageButton
+            android:id="@+id/buttonValidate"
+            android:contentDescription="@string/buttonValidate_contentDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            app:srcCompat="@drawable/ucrop_ic_next"
+            android:background="@color/white"
+            android:layout_gravity="end"
+            tools:ignore="PrivateResource" />
+
+    </Toolbar>
+
+
+    <ImageView
+        android:id="@+id/editedImageView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@string/editedImageView_contentDescription"
+        app:layout_constraintTop_toBottomOf="@id/actionBar"
+        app:layout_constraintBottom_toTopOf="@id/sliderBrightnessLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <LinearLayout
+        android:id="@+id/sliderBrightnessLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/sliderContrastLayout">
+        <TextView
+            android:id="@+id/textViewBrightness"
+            android:gravity="end"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_margin="5dp"
+            android:layout_height="wrap_content"
+            android:text="@string/brightness_label_initial_value" />
+        <SeekBar
+            android:id="@+id/sliderBrightness"
+            android:gravity="start"
+            android:layout_width="0dp"
+            android:layout_weight="3"
+            android:layout_margin="5dp"
+            android:layout_height="wrap_content"
+            android:max="200"
+            android:progress="100" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/sliderContrastLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/buttonCrop">
+        <TextView
+            android:id="@+id/textViewContrast"
+            android:gravity="end"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_margin="5dp"
+            android:layout_height="wrap_content"
+            android:text="@string/contrast_label_initial_value" />
+        <SeekBar
+            android:id="@+id/sliderContrast"
+            android:gravity="start"
+            android:layout_width="0dp"
+            android:layout_weight="3"
+            android:layout_margin="5dp"
+            android:layout_height="wrap_content"
+            android:max="200"
+            android:progress="100" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/buttonCrop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_margin="5dp"
+        android:text="@string/button_crop_label"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
